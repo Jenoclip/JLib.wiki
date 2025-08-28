@@ -16,6 +16,23 @@
 - ``String: JLib_Build`` <sub><img src="https://img.shields.io/badge/Constant-DB41A8?style=flat" alt="Static Badge" height=14></sub>
 - ``String: JLib_Version`` <sub><img src="https://img.shields.io/badge/Constant-DB41A8?style=flat" alt="Static Badge" height=14></sub>
 - ``Fixed: JLib_VerFixed`` <sub><img src="https://img.shields.io/badge/Constant-DB41A8?style=flat" alt="Static Badge" height=14></sub>
+- Math constants
+  - ``Fixed: MathC_Pi`` <sub><img src="https://img.shields.io/badge/Constant-DB41A8?style=flat" alt="Static Badge" height=14></sub>
+  - ``Fixed: MathC_Tau`` <sub><img src="https://img.shields.io/badge/Constant-DB41A8?style=flat" alt="Static Badge" height=14></sub>
+  - ``Fixed: MathC_E`` <sub><img src="https://img.shields.io/badge/Constant-DB41A8?style=flat" alt="Static Badge" height=14></sub>
+  - ``Fixed: MathC_SqRt2`` <sub><img src="https://img.shields.io/badge/Constant-DB41A8?style=flat" alt="Static Badge" height=14></sub>
+  - ``Fixed: MathC_SqRt3`` <sub><img src="https://img.shields.io/badge/Constant-DB41A8?style=flat" alt="Static Badge" height=14></sub>
+  - ``Fixed: MathC_CbRt2`` <sub><img src="https://img.shields.io/badge/Constant-DB41A8?style=flat" alt="Static Badge" height=14></sub>
+  - ``Fixed: MathC_Phi or MathC_Golden`` <sub><img src="https://img.shields.io/badge/Constant-DB41A8?style=flat" alt="Static Badge" height=14></sub>
+  - ``Fixed: MathC_Silver`` <sub><img src="https://img.shields.io/badge/Constant-DB41A8?style=flat" alt="Static Badge" height=14></sub>
+  - ``Fixed: MathC_SupGolden`` <sub><img src="https://img.shields.io/badge/Constant-DB41A8?style=flat" alt="Static Badge" height=14></sub>
+  - ``Fixed: MathC_Connective`` <sub><img src="https://img.shields.io/badge/Constant-DB41A8?style=flat" alt="Static Badge" height=14></sub>
+  - ``Fixed: MathC_Ln2`` <sub><img src="https://img.shields.io/badge/Constant-DB41A8?style=flat" alt="Static Badge" height=14></sub>
+  - ``Fixed: MathC_Y`` <sub><img src="https://img.shields.io/badge/Constant-DB41A8?style=flat" alt="Static Badge" height=14></sub>
+  - ``Fixed: MathC_Embree or MathC_Trefethen`` <sub><img src="https://img.shields.io/badge/Constant-DB41A8?style=flat" alt="Static Badge" height=14></sub>
+  - ``Fixed: MathC_Feigenbaum1`` <sub><img src="https://img.shields.io/badge/Constant-DB41A8?style=flat" alt="Static Badge" height=14></sub>
+  - ``Fixed: MathC_Feigenbaum2`` <sub><img src="https://img.shields.io/badge/Constant-DB41A8?style=flat" alt="Static Badge" height=14></sub>
+  - ``Fixed: MathC_Cahen`` <sub><img src="https://img.shields.io/badge/Constant-DB41A8?style=flat" alt="Static Badge" height=14></sub>
 - Limits
   - ``Int: (UInt8\UByte)_(Min\Max)`` <sub><img src="https://img.shields.io/badge/Constant-DB41A8?style=flat" alt="Static Badge" height=14></sub>
   - ``Int: (Int8\Byte)_(Min\Max)`` <sub><img src="https://img.shields.io/badge/Constant-DB41A8?style=flat" alt="Static Badge" height=14></sub>
@@ -160,7 +177,7 @@
   - ``Void RAP_To_XYZ(Vec3_T* RAP, Vec3_T* Output)`` <sub><img src="https://img.shields.io/badge/Function-CF7100?style=flat" alt="Static Badge" height=14></sub>
   - ``Void XYZ_To_RAP(Vec3_T* XYZ, Vec3_T* Output)`` <sub><img src="https://img.shields.io/badge/Function-CF7100?style=flat" alt="Static Badge" height=14></sub>
   - ``Fixed Tan, Ctg, Sec, CSC(NAng_ Value)`` <sub><img src="https://img.shields.io/badge/Function-CF7100?style=flat" alt="Static Badge" height=14></sub>
-  - ``Num_ XSin_YCos(Num_ X, Y, NAng_ Angle)`` <sub><img src="https://img.shields.io/badge/Function-CF7100?style=flat" alt="Static Badge" height=14></sub>
+  - ``Num_ AngleSwitch(Num_ X, Y, NAng_ Angle)`` <sub><img src="https://img.shields.io/badge/Function-CF7100?style=flat" alt="Static Badge" height=14> [previously: XSin_YCos]</sub>
   - ``Num_ XCos, XSin(Num_ X, NAng_ Angle)`` <sub><img src="https://img.shields.io/badge/Function-CF7100?style=flat" alt="Static Badge" height=14></sub>
   - ``Fixed Distance3D(Vec3_T* V3)`` <sub><img src="https://img.shields.io/badge/Function-CF7100?style=flat" alt="Static Badge" height=14></sub>
   - ``Fixed Map(Fixed Value, fromMin, fromMax, toMin, toMax)`` <sub><img src="https://img.shields.io/badge/Function-CF7100?style=flat" alt="Static Badge" height=14></sub>
