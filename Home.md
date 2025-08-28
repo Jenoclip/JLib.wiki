@@ -47,12 +47,12 @@
   - ``FxD [FixedDiv]`` <sub><img src="https://img.shields.io/badge/Alias-25A948?style=flat" alt="Static Badge" height=14></sub>
   - ``FSqRt [FixedSqRt]`` <sub><img src="https://img.shields.io/badge/Alias-25A948?style=flat" alt="Static Badge" height=14></sub>
 - Math
-  - ``Distance2D [FixedDiv]`` <sub><img src="https://img.shields.io/badge/Alias-25A948?style=flat" alt="Static Badge" height=14></sub>
+  - ``Distance2D [VectorLength]`` <sub><img src="https://img.shields.io/badge/Alias-25A948?style=flat" alt="Static Badge" height=14></sub>
   - ``Atan2 [VectorAngle]`` <sub><img src="https://img.shields.io/badge/Alias-25A948?style=flat" alt="Static Badge" height=14></sub>
   - ``Atan [VectorAngle(1.0, x)]`` <sub><img src="https://img.shields.io/badge/Alias-25A948?style=flat" alt="Static Badge" height=14></sub>
 - Actor actions
-  - ``TID_SetPos [FixedDiv]`` <sub><img src="https://img.shields.io/badge/Alias-25A948?style=flat" alt="Static Badge" height=14></sub>
-  - ``TID_SetVel [FixedDiv]`` <sub><img src="https://img.shields.io/badge/Alias-25A948?style=flat" alt="Static Badge" height=14></sub>
+  - ``TID_SetPos [SetActorPosition]`` <sub><img src="https://img.shields.io/badge/Alias-25A948?style=flat" alt="Static Badge" height=14></sub>
+  - ``TID_SetVel [SetActorVelocity]`` <sub><img src="https://img.shields.io/badge/Alias-25A948?style=flat" alt="Static Badge" height=14></sub>
   - ``TID_GetX [GetActorX]`` <sub><img src="https://img.shields.io/badge/Alias-25A948?style=flat" alt="Static Badge" height=14></sub>
   - ``TID_GetY [GetActorY]`` <sub><img src="https://img.shields.io/badge/Alias-25A948?style=flat" alt="Static Badge" height=14></sub>
   - ``TID_GetZ [GetActorZ]`` <sub><img src="https://img.shields.io/badge/Alias-25A948?style=flat" alt="Static Badge" height=14></sub>
